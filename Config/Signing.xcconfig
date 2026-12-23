@@ -1,0 +1,4 @@
+// Signature locale par défaut ("Sign to Run Locally"), sans compte Apple Developer.
+// Pour signer avec votre équipe, créez Config/Local.xcconfig (ignoré par Git).
+CODE_SIGN_IDENTITY = -
+#include? "Local.xcconfig"
